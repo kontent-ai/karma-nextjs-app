@@ -16,14 +16,14 @@
   },
   "dependencies": {
     "@kontent-ai/core-sdk": "^12.0.0-preview.29",
-    "@kontent-ai/delivery-sdk": "^16.4.8",
+    "@kontent-ai/delivery-sdk": "^16.4.9",
     "@kontent-ai/rich-text-resolver": "^3.0.2",
     "@kontent-ai/rich-text-resolver-react": "^3.0.2",
     "@kontent-ai/smart-link": "^5.0.6",
     "flatted": "^3.4.2",
     "iron-session": "^8.0.4",
-    "next": "^16.4.2",
-    "next-intl": "^4.14.9",
+    "next": "^16.5.0",
+    "next-intl": "^4.16.3",
     "openid-client": "^6.8.4",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
@@ -39,9 +39,14 @@
     "@types/react": "^19.2.10",
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.2",
-    "eslint-config-next": "^16.4.2",
+    "eslint-config-next": "^16.5.0",
     "local-ssl-proxy": "^2.0.5",
     "tailwindcss": "^4.1.18",
     "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "@kontent-ai/model-generator": {
+      "axios": "1.22.0"
+    }
   }
 }
